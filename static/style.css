@@ -1,0 +1,13 @@
+
+body {
+    background-color: #f5f6fa;
+}
+
+.answer {
+    white-space: pre-wrap;
+    line-height: 1.7;
+}
+
+.chat-box {
+    max-width: 750px;
+}
